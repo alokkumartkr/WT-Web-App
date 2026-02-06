@@ -1,0 +1,263 @@
+@media(min-width: 991px ) and (max-width: 1190px){
+    .row .tx-bx a{
+        width: 30%;
+        text-align: center;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px){
+    .form-wraper {
+        flex-direction: column;
+    }
+
+    .compny-address {
+        margin: 0;
+        width: 100%;
+    }
+
+    .form-div {
+        margin: 0;
+        width: 100%;
+    }
+
+    .row .tx-bx a{
+        text-align: center;
+        width: 36%;
+    }
+}
+
+@media(max-width: 601px){
+    input{
+        margin-bottom: 10px;
+    }
+
+    .contact-form .input-group{
+        margin-bottom: 0;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 767.98px) {
+
+    
+
+    .header {
+        height: 85vh;
+
+    }
+
+    .header-content {
+        width: 100%;
+        padding: 0 40px;
+        top: 46%;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+
+    .row .tx-bx a {
+        text-align: center;
+        width: 24%;
+    }
+
+    .row1 .img-bx,
+    .row2 .img-bx {
+        width: 100%;
+    }
+
+    .row1 .tx-bx,
+    .row2 .tx-bx {
+        width: 100%;
+    }
+
+    .showcase {
+        padding: 6.5rem 0;
+    }
+
+    .row1 {
+        margin-bottom: 6.5rem;
+    }
+
+    .sec-2 {
+        padding: 6.5rem 0;
+    }
+
+    .cards {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .contact-us {
+        flex-direction: column;
+                 padding-bottom: 30px;
+    }
+
+    .ct-banner-lft p{
+        margin-bottom: 5px;
+    }
+
+       .form-wraper {
+        flex-direction: column;
+    }
+
+    .compny-address {
+        margin: 0;
+        width: 100%;
+    }
+
+    .form-div {
+        margin: 0;
+        width: 100%;
+    }
+}
+
+
+    
+
+ 
+
+@media (max-width: 500px) {
+    html {
+        font-size: 50%;
+    }
+
+    /* ########## Nav ########## */
+
+    .navbar .logo,
+    .navbar .nav-items {
+        float: none;
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .header {
+        height: 70vh;
+    }
+
+    .header-content {
+        width: 100%;
+        top: 38%;
+    }
+
+    .row .tx-bx a {
+        width: 95%;
+    }
+
+    .showcase {
+        padding: 5rem 0;
+    }
+
+    .row1 {
+        margin-bottom: 5rem;
+    }
+
+
+    .sec-2 {
+        padding: 5rem 0;
+    }
+
+    .head {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 0.5em 1.5em;
+        font-weight: 500;
+        text-transform: uppercase;
+        margin: 0.5em;
+        border: 1px solid var(--tx-red);
+        border-radius: 10em;
+    }
+
+    .main-head-btn {
+        font-size: 1.6rem;
+    }
+
+    /* ################ sec-1 ############### */
+
+    .row {
+        height: auto;
+        width: 100%;
+        transition: 0.5s;
+
+    }
+
+
+
+    .row .img-bx,
+    .row .tx-bx {
+        width: 100%;
+        text-align: center;
+        height: 50%;
+    }
+
+
+    /* ################ Sec-2 ################### */
+
+    .card {
+        width: 100%;
+        margin-bottom: 5rem;
+    }
+
+    .card-3 {
+        margin: 0;
+    }
+
+
+    /* ################### ABOUT PAGE ################## */
+
+    .contact-us .abt-btn {
+        font-size: 1.29rem;
+    }
+
+    .archs {
+        gap: 3rem;
+    }
+
+
+    .contact-us {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 3rem 3rem
+    }
+
+    footer {
+        padding: 2rem 0;
+    }
+
+    .about {
+        padding: 5rem 0;
+    }
+
+    /* --------contact---Form----------- */
+
+      .form-wraper {
+        flex-direction: column;
+    }
+
+    .compny-address {
+        margin: 0;
+        width: 100%;
+    }
+
+    .form-div {
+        margin: 0;
+        width: 100%;
+    }
+
+    
+    .contact-form .map-bx {
+        height: 240px;
+    }
+   
+}
+
+ 
